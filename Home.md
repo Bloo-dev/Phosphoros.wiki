@@ -3,7 +3,7 @@ arduDMX is an open-source and moddable light organ to drive DMX fixtures from a 
 
 arduDMX is mainly designed for the home environment, and consists of two main components:
 - the arduDMX software package, consisting of multiple libraries for arduino and a sketch that ties it all together
-- plans for dedicated PCBs and a front control panel featuring an LCD
+- plans for dedicated PCBs and a front control panel featuring a industry-standard 16x02 display 
 
 arduDMX hardware is designed to be attached to an Arduino Uno like any other shield, allowing wide compatibility with Arduino Uno revisions.
 
