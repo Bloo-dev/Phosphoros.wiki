@@ -10,8 +10,8 @@ The PCBs are designed to fit into the specific housing listed below. Whilst you 
 
 | Role  | Amount | Manufacturer | Product Name | Description | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Shell | 1× | [Bopla](https://www.bopla.de) | [Alubos ABPH 1680-0100](https://www.bopla.de/en/enclosure-technology/alubos/enclosure-profiles-horizontally-divided-1/abph-1680/abph-1680-0100) | Powder-coated aluminium extrusion housing with M3 mounting rail. |
-| Back Plate | 1×  | [Bopla](https://www.bopla.de) | [Alubos ABD 1680](https://www.bopla.de/en/enclosure-technology/alubos/cover-1/end-cover-1/abd-1680) | Powder-coated aluminium lid with seal for closing the back side of the housing. |
+| Shell | 1× | [Bopla](https://www.bopla.de/en/) | [Alubos ABPH 1680-0100](https://www.bopla.de/en/enclosure-technology/alubos/enclosure-profiles-horizontally-divided-1/abph-1680/abph-1680-0100) | Powder-coated aluminium extrusion housing with M3 mounting rail. |
+| Back Plate | 1×  | [Bopla](https://www.bopla.de/en/) | [Alubos ABD 1680](https://www.bopla.de/en/enclosure-technology/alubos/cover-1/end-cover-1/abd-1680) | Powder-coated aluminium lid with seal for closing the back side of the housing. |
 | Front Plate | 1×  | Custom Milled  | [Plans Available](https://github.com/Bloo-dev/Phosphoros/tree/master/hardware/Fusion360) | Custom Milled element to act as the user interface. |
 | XLR-3 Socket | 1× | [NEUTRIK](https://www.neutrik.com) | [NC3FD-LX](https://www.neutrik.com/en/product/nc3fd-lx) | Panel-mount XLR-3 socket. Importantly, the DMX XLR-3 ground pin is **not** connected with the chassis. |
 | M3×12mm Screws | 22× | --- | --- | Zinc coated machine screws, lentil or cylinder head. |
