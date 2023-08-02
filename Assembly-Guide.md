@@ -27,6 +27,11 @@ The PCBs are designed to fit into the specific housing listed below. Whilst you 
 Notably, most of the screws are used to hold circuit boards in place, hence a large head is preferrable for these. The two USB-B Ports are not listed here, as they are secured to the circuit boards, not the housing (at least no directly).
 
 ## Printed Circuit Boards
-Plans for the Phosphoros PCBs can be found at [`/hardware/`](https://github.com/Bloo-dev/Phosphoros/tree/master/hardware)
+Plans for the Phosphoros PCBs can be found at [`/hardware/`](https://github.com/Bloo-dev/Phosphoros/tree/master/hardware). There are 3 PCBs available, all in the form of a [KiCad](https://www.kicad.org/):
+* `Phosphoros_mainboard.zip`: This PCB holds the main logic components of the light organ. It acts as an Arduino Uno shield and houses the user interface buttons, the audio signal processing and a fully isolated DMX controller.
+* `Phosphoros_power-port.zip`: This is a simple USB-B breakout board to be mounted to the housing.
+* `Phosphoros_programming-port.zip`: This PCB acts as a data pass-through for a USB-B programming port and has terminals for an external +5V input. If +5V are connected to the programming USB-B port, a relay will switch two contacts.
+
+
 
 # Assembly Guide
