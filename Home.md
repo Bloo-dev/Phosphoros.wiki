@@ -17,11 +17,12 @@ Depending on your use case you may consider implementing a full suite of Phorsph
 
 ## Legal Notices
 ### Software
-The Phorsphoros software package is distributed under the [MIT License](https://github.com/Bloo-dev/Phorsphoros/blob/master/LICENSE).
+The Phorsphoros software package, excluding third-party software, is distributed under the [MIT License](https://github.com/Bloo-dev/Phorsphoros/blob/master/LICENSE).
 
 ### Hardware
 The plans and drawings for hardware contained within the repository are distributed under the [MIT License](https://github.com/Bloo-dev/Phorsphoros/blob/master/LICENSE).
 
 ### Third Parties
-Phorsphoros relies on some third party parts and libraries to function. Examples for these third party components are named within this wiki, but may be replaced by similar components to suit your needs.
-No source code, plans, or otherwise copyrightable content of these third party components are distributed within this repository, and you must consult the copyright holders of those third party components if you wish to publish source code or plans for these components yourself.
+Phorsphoros relies on some third party parts and libraries to function. Examples for these third party components are named within this wiki, but may be replaced by similar components to suit your needs. Included third-party software is not covered by the Phosphoros software package's MIT License but by the respective third-party's license.
+Included third-party software:
+- DMX library by [Conceptinetics](https://sourceforge.net/projects/dmxlibraryforar), located at `libraries/Conceptinetics` and licensed under GPL3 (see directory)
